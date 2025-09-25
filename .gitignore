@@ -5,16 +5,14 @@ __pycache__/
 *.pyd
 *.db
 *.sqlite3
-
-# Virtual environment
+*.egg-info/
+.env
+.venv/
 venv/
-.env/
-*.env
 
-# OAuth / API credentials
-token.json
-credentials.json
-client_secrets.json
+# VSCode / IDE
+.vscode/
+.idea/
 
 # Logs
 *.log
@@ -23,10 +21,6 @@ client_secrets.json
 .DS_Store
 Thumbs.db
 
-# IDE/project settings
-.vscode/
-.idea/
-*.iml
-
-# Uvicorn/fastapi cache
-*.pid
+# Notion / Gmail secrets
+client_secrets.json
+token.json
