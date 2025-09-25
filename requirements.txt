@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+google-auth
+google-auth-oauthlib
+google-api-python-client
+notion-client
+python-dotenv
+requests
+gemini-python   # replace with the official Gemini SDK if available
